@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: serif;
+}
+
+nav {
+  background-image: linear-gradient(60deg, #fec5bb, #fcd5ce, #fae1dd);
+  color: #da627d;
+  padding: 12px 3px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #b53450;
+  margin: 0 23px;
+  font-weight: 800;
+  font-size: 35px;
+  cursor: pointer;
+}
+
+ul {
+  display: flex;
+  margin: 0 23px;
+  align-items: center;
+}
+
+ul > li {
+  list-style: none;
+  margin: 0 13px;
+  cursor: pointer;
+}
+
+ul > li:hover {
+  color: white;
+  font-size: 1.02rem;
+}
+
+.container {
+  background-color: #f8edeb;
+  height: 91vh;
+}
